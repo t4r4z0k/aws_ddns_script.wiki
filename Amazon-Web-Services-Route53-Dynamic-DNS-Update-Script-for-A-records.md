@@ -1,4 +1,4 @@
-This is bash script that checks if the IP address set in the A record of a domain is the correct one and automatically updates the A record if needed. Developed and tested on Debian.
+This is a bash script that checks if the IP address set in the A record of a domain is the correct one and automatically updates the A record if needed. Developed and tested on Debian stretch/buster.
 
 Prerequisites:
 1. aws cli command line utility installed and configured for all users who will run it
